@@ -2,6 +2,17 @@
 
 A minimalist, high-performance, and printer-friendly web application built with Spring Boot to manage products and generate real-time dual-column A4 PDF price lists.
 
+<img width="1204" height="727" alt="image" src="https://github.com/user-attachments/assets/f8d1e6b5-abd4-4c3d-98a2-8962d3ccf375" />
+
+
+---
+## 🛠️ Tech Stack
+
+* **Backend:** Java 17 / Spring Boot 3
+* **Database ORM:** Spring Data JPA & Hibernate
+* **Database Engine:** PostgreSQL
+* **Template Engine:** Thymeleaf & HTML5 (Bootstrap 5)
+* **PDF Generation:** OpenPDF
 ---
 
 ## 🚀 Features
@@ -12,17 +23,6 @@ A minimalist, high-performance, and printer-friendly web application built with 
 * **Printer-Friendly PDF Engine:** Generates high-contrast, black-and-white dual-column PDFs with embedded local Arial font for native Turkish character support.
 * **Flexible Pricing:** Supports optional prices; missing values are cleanly rendered as a hyphen (`—`) instead of throwing exceptions.
 * **Immutable Timestamps:** Automatically captures original product creation times and locks them securely against updates.
-
----
-
-## 🛠️ Tech Stack
-
-* **Backend:** Java 17 / Spring Boot 3
-* **Database ORM:** Spring Data JPA & Hibernate
-* **Database Engine:** PostgreSQL
-* **Template Engine:** Thymeleaf & HTML5 (Bootstrap 5)
-* **PDF Generation:** OpenPDF
-
 ---
 
 ## ⚙️ Configuration & Installation
@@ -40,4 +40,3 @@ spring.jpa.hibernate.ddl-auto=update
 mvn clean package
 
 java -jar target/fiyatListesi-0.0.1-SNAPSHOT.jar
-
